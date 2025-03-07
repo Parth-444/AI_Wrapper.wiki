@@ -66,3 +66,6 @@ Several LLMs were evaluated before selecting Gemini and Llama 3.3. The key consi
 The **combination of Gemini and Llama 3.3** was selected to balance speed, accuracy, and cost.
 
 ---
+
+## Current Interface & Future Expansion
+At present, the LLM wrapper operates as a CLI-based interface, allowing users to submit prompts via the command line. However, if required, a Flask-based web interface can be developed to provide a more user-friendly experience. This would allow seamless interaction through a web application, making it easier to integrate with other systems or services.
